@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NANNDA</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+Sinhala:wght@600&family=Playfair+Display:ital,wght@0,700;1,600&display=swap">
+<link rel="stylesheet" href="css/styles.css">
+<script type="module" src="js/app.js"></script>
+</head>
+<body>
+<header><button id="lang" type="button">සිංහල</button><h1>NANNDA</h1><p>Stitched to your measure. Curtains cut to your window.</p></header>
+<nav id="menu"><a href="#home">Home</a><a href="#services">Services</a><a href="#shop">Order</a><a href="#gallery">Gallery</a><a href="#how">How it works</a><a href="#measure">Measuring</a><a href="#faq">Questions</a><a href="#contact">Contact</a></nav>
+<main>
+<section id="home"><p><strong>20+ years of experience</strong></p><h2>Clothes and curtains made to fit you</h2><p>Pick an item, enter your measurements, see an estimate and send it to us on WhatsApp.</p><a class="btn" href="#shop">Start your order</a> <a class="btn alt" href="https://wa.me/94779856295" target="_blank" rel="noopener">Chat on WhatsApp</a></section>
+<section id="services"><h2>What we stitch</h2><ul class="cards"><li><h3>Window curtains</h3><p>Cotton or blackout curtains cut to your window.</p></li><li><h3>Saree blouses</h3><p>Lined blouses stitched to your measurements.</p></li><li><h3>Frocks and sets</h3><p>Casual frocks, skirts and tops.</p></li></ul></section>
+<section id="why"><h2>Why order from us</h2><ul class="cards"><li><h3>Made to your measure</h3><p>Each piece is cut for you, not picked off a rack.</p></li><li><h3>See an estimate first</h3><p>Get a price guide before you send your order.</p></li><li><h3>Easy WhatsApp ordering</h3><p>No account and no online payment.</p></li></ul></section>
+<section class="band"><p>Good stitching starts with careful measuring.</p></section>
+<section id="shop"><h2>Choose and order</h2><p>Prices shown are approximate.</p>
+<nav id="tabs" aria-label="Categories"></nav>
+<ul id="catalog"></ul>
+<form id="order" novalidate>
+<h2>Your order</h2>
+<p id="selected"></p>
+<fieldset id="curtain"><legend>Window details</legend><label>Window unit<select name="curtainUnit"><option value="in">Inches</option><option value="ft">Feet</option></select></label><label>Window width<input name="windowWidth" inputmode="decimal" value="" autocomplete="off"></label><label>Curtain drop<input name="drop" inputmode="decimal" value="" autocomplete="off"></label><label>Panels<input name="panels" inputmode="numeric" value="2" autocomplete="off"></label><label>Fullness (times window width)<input name="fullness" inputmode="decimal" value="2" autocomplete="off"></label><label>Fabric width (inches)<input name="fabricWidthIn" inputmode="decimal" value="48" autocomplete="off"></label><label>Round total to<select name="rounding"><option value="none">No rounding</option><option value="10">LKR 10</option><option value="50">LKR 50</option><option value="100">LKR 100</option></select></label></fieldset>
+<fieldset id="garment"><legend>Your measurements</legend><label>Garment type<select name="garment"><option value="Saree blouse">Saree blouse</option><option value="Frock">Frock</option><option value="Skirt and top set">Skirt and top set</option><option value="Other">Other</option></select></label><label>Measurement unit<select name="unit"><option value="in">Inches</option><option value="cm">Centimetres</option></select></label><label>Bust<input name="bust" inputmode="decimal" value="" autocomplete="off"></label><label>Waist<input name="waist" inputmode="decimal" value="" autocomplete="off"></label><label>Hip<input name="hip" inputmode="decimal" value="" autocomplete="off"></label><label>Length<input name="length" inputmode="decimal" value="" autocomplete="off"></label></fieldset>
+<label>Notes<textarea name="notes" rows="3"></textarea></label>
+<p id="status" role="status"></p>
+<button id="send">Send on WhatsApp</button>
+<button id="copy" type="button">Copy full quote</button>
+<textarea id="fallback" aria-label="Full quote" rows="8" readonly hidden></textarea>
+</form>
+</section>
+<section id="gallery"><h2>The craft</h2><div class="gallery"><img src="images/g1.jpg" alt="Cutting a pattern" loading="lazy"><img src="images/g2.jpg" alt="Stitching" loading="lazy"><img src="images/g3.jpg" alt="Measuring tape" loading="lazy"><img src="images/g4.jpg" alt="Ribbons and threads" loading="lazy"><img src="images/g5.jpg" alt="Buttons" loading="lazy"><img src="images/g6.jpg" alt="Sewing machine" loading="lazy"></div></section>
+<section id="how"><h2>How to order</h2><ol class="cards"><li><h3>Choose</h3><p>Pick an item from the list.</p></li><li><h3>Measure</h3><p>Enter window or body measurements.</p></li><li><h3>Send</h3><p>Send the estimate on WhatsApp, with design photos if you like.</p></li><li><h3>Confirm</h3><p>We agree the final price and date in the chat.</p></li></ol></section>
+<section id="measure"><h2>How to measure</h2><ul class="cards"><li><h3>Window width</h3><p>Measure the rod or rail from end to end.</p></li><li><h3>Curtain drop</h3><p>Measure from the rod down to where the curtain should end.</p></li><li><h3>Bust, waist and hip</h3><p>Keep the tape level and comfortably loose around the fullest bust, the natural waist and the widest hip.</p></li><li><h3>Length</h3><p>Measure from the top of the shoulder down to the hem you want.</p></li></ul></section>
+<section id="faq"><h2>Common questions</h2><details><summary>Is the estimate the final price?</summary><p>No. It is a guide. We confirm the price before any work starts.</p></details><details><summary>Do I pay on this site?</summary><p>No. The site takes no payments.</p></details><details><summary>What if I am not sure how to measure?</summary><p>Message us on WhatsApp before you order.</p></details></section>
+<section id="cta"><h2>Ready to order?</h2><a class="btn" href="#shop">Fill the order form</a> <a class="btn alt" href="tel:+94760495941">076 049 5941</a> <a class="btn alt" href="https://wa.me/94779856295" target="_blank" rel="noopener">WhatsApp</a></section>
+<section id="contact"><h2>Contact us</h2><p>077 985 6295 · 076 049 5941</p><p>Nannapurawa, Bibile, Sri Lanka</p><iframe title="Map of Nannapurawa, Bibile" src="https://maps.google.com/maps?q=Nannapurawa%2C+Bibile%2C+Sri+Lanka&output=embed" loading="lazy" style="width:100%;height:300px;border:0"></iframe><p><a class="btn alt" href="https://www.google.com/maps/search/?api=1&query=Nannapurawa%2C+Bibile%2C+Sri+Lanka" target="_blank" rel="noopener">Open in Google Maps</a></p><a class="btn" href="tel:+94779856295">Call</a> <a class="btn alt" href="https://wa.me/94779856295" target="_blank" rel="noopener">WhatsApp</a></section>
+
+</main>
+<footer><p class="brand">NANNDA</p><p>Tailoring and curtains, made to measure.</p><p>Nannapurawa, Bibile, Sri Lanka</p><p><a href="tel:+94779856295">077 985 6295</a> · <a href="tel:+94760495941">076 049 5941</a></p></footer>
+<a id="float" href="https://wa.me/94779856295" target="_blank" rel="noopener">WhatsApp</a>
+</body>
+</html>

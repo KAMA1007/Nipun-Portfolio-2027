@@ -1,0 +1,57 @@
+{
+ "schemaVersion": 1,
+ "items": [
+  {
+   "id": "cur-cotton",
+   "name": "Cotton window curtain",
+   "category": "Curtains",
+   "imageUrl": "https://example.com/photos/cur-cotton.webp",
+   "imageAlt": "Cotton window curtain",
+   "ratePerYardLkr": 700,
+   "stitchingPerPanelLkr": 450,
+   "defaultFabricWidthIn": 48,
+   "active": true,
+   "updatedAt": "2026-12-24T00:00:00+05:30",
+   "nameSi": "කපු ජනෙල් තිරය"
+  },
+  {
+   "id": "cur-blackout",
+   "name": "Blackout curtain",
+   "category": "Curtains",
+   "imageUrl": "https://example.com/photos/cur-blackout.webp",
+   "imageAlt": "Blackout curtain",
+   "ratePerYardLkr": 1400,
+   "stitchingPerPanelLkr": 700,
+   "defaultFabricWidthIn": 108,
+   "active": true,
+   "updatedAt": "2026-12-24T00:00:00+05:30",
+   "nameSi": "අඳුරු කරන (blackout) තිරය"
+  },
+  {
+   "id": "blouse-lined",
+   "name": "Lined saree blouse",
+   "category": "Blouses & Sarees",
+   "imageUrl": "https://example.com/photos/blouse-lined.webp",
+   "imageAlt": "Lined saree blouse",
+   "ratePerYardLkr": 0,
+   "baseStitchingLkr": 1500,
+   "defaultFabricWidthIn": 44,
+   "active": true,
+   "updatedAt": "2026-12-24T00:00:00+05:30",
+   "nameSi": "ලයිනින් සහිත සාරි හැට්ටය"
+  },
+  {
+   "id": "frock-casual",
+   "name": "Casual frock",
+   "category": "Frocks & Sets",
+   "imageUrl": "https://example.com/photos/frock-casual.webp",
+   "imageAlt": "Casual frock",
+   "ratePerYardLkr": 0,
+   "baseStitchingLkr": 1800,
+   "defaultFabricWidthIn": 44,
+   "active": true,
+   "updatedAt": "2026-12-24T00:00:00+05:30",
+   "nameSi": "සාමාන්‍ය ගවුම"
+  }
+ ]
+}
