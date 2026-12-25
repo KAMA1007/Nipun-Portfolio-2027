@@ -13,5 +13,12 @@ function say(t,u){const p=document.createElement("p");p.textContent=t;if(u)p.cla
 function open(){chat.hidden=false;if(!log.children.length)say("Hi! Ask me about projects, skills or contact.");q.querySelector("input").focus()}
 document.getElementById("open").onclick=open;
 document.getElementById("close").onclick=()=>chat.hidden=true;
-q.onsubmit=e=>{e.preventDefault();const i=q.querySelector("input"),t=i.value.trim();if(!t)return;i.value="";say(t,1);
-  const r=RULES.find(([re])=>re.test(t));say(r?r[1]():"Mata eka therune na. Please ask Nipun on WhatsApp.")};
+// Worker eka deploy karata passe URL eka methana danna.
+const AI_URL="https://lively-poetry-b3e4.nipundilshan690.workers.dev/";
+function rules(t){const r=RULES.find(([re])=>re.test(t));return r?r[1]():"Mata eka therune na. Please ask Nipun on WhatsApp."}
+q.onsubmit=async e=>{e.preventDefault();const i=q.querySelector("input"),t=i.value.trim();if(!t)return;i.value="";say(t,1);
+  if(!AI_URL)return say(rules(t));
+  try{const r=await fetch(AI_URL,{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({q:t})});
+    if(!r.ok)throw 0;const d=await r.json();if(!d.answer)throw 0;say(d.answer)}
+  catch{say(rules(t))}
+};
