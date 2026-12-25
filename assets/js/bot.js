@@ -4,7 +4,7 @@ const RULES=[
  [/skill|tech|puluwan|dannawa/i,()=>"Windows, Linux, networking, Python, C# .NET, React, TypeScript, Firebase and n8n."],
  [/contact|number|email|whatsapp|hire|price|gana/i,()=>"WhatsApp: +94 77 985 6295\nEmail: nipundilshan690@gmail.com"],
  [/service|repair|network|website|hadala/i,()=>"KAMA IT Solutions does computer repair, network setup and websites. Message on WhatsApp for a quote."],
- [/stud|degree|ucsc|campus|igena/i,()=>"BIT at UCSC, plus a hardware and networking diploma from VTC Academy."],
+ [/stud|degree|ucsc|campus|igena/i,()=>"BIT at UCSC, plus a hardware and networking diploma from the National Youth Services Council."],
  [/job|intern|experience|rassawa/i,()=>"IT Intern at Kahawatte Plantations PLC since December 2026."],
  [/\b(hi|hello|hey|ayubowan)\b|kohomada/i,()=>"Hi! Ask me about projects, skills, services or contact details."]
 ];
